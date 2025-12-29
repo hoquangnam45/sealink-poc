@@ -1,0 +1,8 @@
+quarkus:
+  rest-client:
+    gateway-api:
+      url: https://stage.code.quarkus.io/api
+app:
+  thread-pool:
+    send-message:
+      core-size: 10
